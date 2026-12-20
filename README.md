@@ -19,4 +19,4 @@ Repozytorium do przedmiotu „Wprowadzenie do przetwarzania w chmurze”.
 - [Ćwiczenie 1](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/%C4%86wiczenia%201%20%E2%80%94%20rozwi%C4%85zania.ipynb)
 - [Ćwiczenie 2](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/%C4%86wiczenia%202%20-%20zagadki)
 - [Ćwiczenie 4](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/Cwiczenia_04_Gdzie_chmura_trzyma_dane.ipynb)
-- [Ćwiczenie 5](https://github.com/rafwojt/chmura-cwiczenia/blob/2f8092c1e754bdc890a4df1bbf558c7de0320d54/Copy_of_Wyklad_05_Quiz.ipynb)
+- [Ćwiczenie 5](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/Kopia_Wyklad_05_Quiz.ipynb)
