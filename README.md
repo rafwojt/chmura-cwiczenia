@@ -18,3 +18,4 @@ Repozytorium do przedmiotu „Wprowadzenie do przetwarzania w chmurze”.
 - [Notatka: bezpieczeństwo](notatki/bezpieczenstwo.md)
 - [Ćwiczenia 1](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/%C4%86wiczenia%201%20%E2%80%94%20rozwi%C4%85zania.ipynb)
 - [Ćwiczenia 2](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/%C4%86wiczenia%202%20-%20zagadki)
+- [Ćwiczenia 4](https://colab.research.google.com/github/rafwojt/chmura-cwiczenia/blob/main/Cwiczenia_04_Gdzie_chmura_trzyma_dane.ipynb)
